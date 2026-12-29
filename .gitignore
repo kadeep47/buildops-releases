@@ -1,0 +1,19 @@
+# Secrets and private notes
+.env*
+!.env.example
+.vault/
+*.local.md
+.claude/settings.local.json
+
+# Release binaries belong on GitHub Releases, not in git
+*.apk
+*.aab
+
+# Media goes to R2 or Drive; commit the recipe instead
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+# OS junk
+.DS_Store
